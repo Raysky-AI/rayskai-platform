@@ -6,10 +6,10 @@
     "node": ">=22.13.0"
   },
   "scripts": {
-    "dev": "node init && vinext dev",
-    "build": "node init && vinext build",
+    "dev": "node initiate && vinext dev",
+    "build": "node initiate && vinext build",
     "vercel-build": "next build",
-    "start": "node init && vinext start",
+    "start": "node initiate && vinext start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
   },
   "dependencies": {
